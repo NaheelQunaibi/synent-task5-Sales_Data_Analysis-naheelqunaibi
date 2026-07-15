@@ -1,0 +1,49 @@
+Title: Superstore Sales Data Analysis – Business Insights
+
+1. Introduction (15–20 sec)
+"Hi, I’m [Your Name], and today I’ll walk you through my Sales Data Analysis project. I used the Superstore dataset to understand business performance and extract actionable insights for revenue and profit growth."
+
+2. Problem & Approach (30–40 sec)
+"The main questions were:
+
+What are the monthly revenue trends and seasonality?
+
+Which products and categories are top‑sellers?
+
+How do discounts and other factors affect profit?
+
+I used Python with Pandas for data manipulation, Seaborn and Matplotlib for visualisations, and performed statistical analysis to derive insights."
+
+3. Key Findings (60–90 sec)
+Revenue Trends
+
+"I found a clear seasonal pattern – revenue peaks in November and December, with the highest month at $118,455. December revenue is 70% above the annual average, highlighting the importance of Q4 planning."
+
+Top Products
+
+"Technology is the top category with over $839,000 in sales, driven by high‑ticket items. Among sub‑categories, Chairs lead with $335,768. Regionally, West and East outperform Central."
+
+Profit & Discounts
+
+"Total profit is $292,296. Technology is the most profitable, while Furniture lags behind – Tables alone lose over $17,000. There's a strong negative correlation between discounts and profit, meaning higher discounts significantly hurt the bottom line."
+
+4. Recommendations & Conclusion (30–40 sec)
+"Based on these insights, I recommend:
+
+Stock up on Chairs and Technology products during Q4.
+
+Reduce discounts on Furniture and avoid discounting loss‑making items.
+
+Target region‑specific campaigns, especially in the Central region.
+
+In summary, this analysis shows that by focusing on seasonality, product mix, and pricing strategy, the business can significantly improve revenue and profitability."
+
+"Thank you for watching!"
+
+Video Tips
+Slides: Use 2‑3 slides showing the key charts (Monthly Revenue, Top Products, Profit vs. Discount).
+
+Voice: Speak clearly and at a steady pace.
+
+Optional: Briefly scroll through the notebook to show the code/visuals.
+
